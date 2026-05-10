@@ -1,0 +1,169 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f8f9fa;
+}
+
+/* Navbar */
+
+.navbar{
+  background:black;
+}
+
+.navbar-brand{
+  font-size:28px;
+  font-weight:bold;
+  color:#fff !important;
+}
+
+.nav-link{
+  color:white !important;
+  margin-left:15px;
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:#ffc107 !important;
+}
+
+/* Hero Section */
+
+/* .hero{
+  height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1400&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  color:white;
+} */
+ .hero{
+  height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://fashion-era.com/wp-content/uploads/2022/11/affordable-womens-clothing-925x540.jpeg.webp');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  color:white;
+}
+
+.hero h1{
+  font-size:65px;
+  font-weight:bold;
+}
+
+.hero p{
+  font-size:20px;
+  margin:20px 0;
+}
+
+/* Products */
+
+.products{
+  padding:80px 0;
+}
+
+.card{
+  border:none;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+.card img{
+  height:350px;
+  object-fit:cover;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Banner */
+
+.banner{
+  background:black;
+  color:white;
+  padding:80px 20px;
+  text-align:center;
+}
+
+/* About */
+
+.about{
+  padding:80px 0;
+}
+
+.about img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* Contact */
+
+.contact{
+  background:#f1f1f1;
+  padding:80px 0;
+}
+
+/* Footer */
+
+footer{
+  background:black;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+/* Social Icons */
+
+.social-icons i{
+  font-size:22px;
+  margin:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.social-icons i:hover{
+  color:#ffc107;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:40px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  .card img{
+    height:250px;
+  }
+
+}
